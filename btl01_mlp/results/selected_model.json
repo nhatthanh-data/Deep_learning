@@ -1,0 +1,10 @@
+{
+ "selected_by": "validation MSE (mean over seeds, A=1000)",
+ "hidden": [
+  16,
+  16,
+  16
+ ],
+ "ckpt": "checkpoints/C_C3_seed1.pt",
+ "val_mse_mean": 6.529947881925588e-07
+}
